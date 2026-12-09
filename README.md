@@ -12,11 +12,11 @@ Documentação do sistema de registro do patrimônio do Ministério das Relaçõ
 | Bens ativos na SERE (planilha da CPAT) | 50.479 |
 | Bens de acervo (conta 123110406 – Obras de arte e peças para exposição) | 3.855 |
 | Unidades administrativas da SERE | 194 |
-| Regras de negócio catalogadas | 74 |
-| Requisitos funcionais | 39 |
-| Testes automatizados | 92 |
+| Regras de negócio catalogadas | 85 |
+| Requisitos funcionais | 44 |
+| Testes automatizados | 104 |
 
-<p class="legenda">Fonte: servidor de demonstração do protótipo e código-fonte, consultados em 08/12/2026.</p>
+<p class="legenda">Fonte: servidor de demonstração do protótipo, consultado em 08/12/2026 (bens, acervo e unidades); código-fonte do protótipo no commit <code>3506254</code>, de 09/12/2026 (regras, requisitos e testes).</p>
 
 ## Como ler esta documentação
 
@@ -34,3 +34,10 @@ Documentação do sistema de registro do patrimônio do Ministério das Relaçõ
 - Identificadores estáveis: `RF` requisito funcional, `RNF` não funcional, `US` história de usuário, `RN` regra de negócio, `UC` caso de uso, `ADR` decisão de arquitetura, `AF` achado da análise funcional.
 - Diagramas escritos em [Mermaid](https://mermaid.js.org/), versionados como texto.
 - Cada página termina com **Pendências**, **Fontes** e **Histórico de versões**.
+
+## Histórico de versões
+
+| Versão | Data | Descrição | Autor | Revisor |
+|---|---|---|---|---|
+| 1.0 | 08/12/2026 | Versão inicial. | — | — |
+| 1.1 | 09/12/2026 | Contagens atualizadas ao commit `3506254` do protótipo (85 regras, 44 requisitos funcionais, 104 testes). | — | — |
