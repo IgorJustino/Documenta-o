@@ -12,11 +12,11 @@ Documentação do sistema de registro do patrimônio do Ministério das Relaçõ
 | Bens ativos na SERE (planilha da CPAT) | 50.479 |
 | Bens de acervo (conta 123110406 – Obras de arte e peças para exposição) | 3.855 |
 | Unidades administrativas da SERE | 194 |
-| Regras de negócio catalogadas | 85 |
+| Regras de negócio catalogadas | 87 |
 | Requisitos funcionais | 44 |
-| Testes automatizados | 104 |
+| Testes automatizados | 108 |
 
-<p class="legenda">Fonte: servidor de demonstração do protótipo, consultado em 08/12/2026 (bens, acervo e unidades); código-fonte do protótipo no commit <code>3506254</code>, de 09/12/2026 (regras, requisitos e testes).</p>
+<p class="legenda">Fonte: servidor de demonstração do protótipo, consultado em 08/12/2026 (bens, acervo e unidades); código-fonte do protótipo no commit <code>ae377c5</code>, de 09/12/2026 (regras, requisitos e testes).</p>
 
 ## Como ler esta documentação
 
@@ -41,3 +41,4 @@ Documentação do sistema de registro do patrimônio do Ministério das Relaçõ
 |---|---|---|---|---|
 | 1.0 | 08/12/2026 | Versão inicial. | — | — |
 | 1.1 | 09/12/2026 | Contagens atualizadas ao commit `3506254` do protótipo (85 regras, 44 requisitos funcionais, 104 testes). | — | — |
+| 1.2 | 10/12/2026 | Contagens atualizadas ao commit `ae377c5` do protótipo (87 regras, 108 testes). | — | — |
